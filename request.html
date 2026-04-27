@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>ГарантПлюс — заявка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">Г+</span>
+      <span>ГарантПлюс</span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги</a>
+      <a href="request.html">Заявка</a>
+    </nav>
+
+    <a href="request.html" class="header-btn">Консультация</a>
+  </div>
+</header>
+
+<main>
+  <section class="container request-section">
+    <div class="request-info">
+      <span class="eyebrow">Онлайн-заявка</span>
+      <h1>Получите предварительный расчет полиса</h1>
+      <p>
+        Заполните форму. Специалист свяжется с вами, уточнит детали
+        и предложит подходящую страховую программу.
+      </p>
+
+      <div class="notice">
+        Отправка формы не является заключением договора.
+        Данные используются только для консультации.
+      </div>
+    </div>
+
+    <form id="insuranceForm" class="form" action="#" method="post">
+      <h2>Данные клиента</h2>
+
+      <label>
+        ФИО
+        <input type="text" id="name" placeholder="Иванов Иван Иванович">
+      </label>
+
+      <label>
+        Телефон
+        <input type="tel" id="phone" placeholder="+7 999 123-45-67">
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="email" placeholder="example@mail.ru">
+      </label>
+
+      <label>
+        Вид страхования
+        <select id="insuranceType">
+          <option value="">Выберите программу</option>
+          <option value="Автострахование">Автострахование</option>
+          <option value="Медицинское страхование">Медицинское страхование</option>
+          <option value="Страхование имущества">Страхование имущества</option>
+        </select>
+      </label>
+
+      <div class="radio-box">
+        <p>Удобный способ связи</p>
+
+        <label>
+          <input type="radio" name="contact" value="phone">
+          Телефон
+        </label>
+
+        <label>
+          <input type="radio" name="contact" value="email">
+          Email
+        </label>
+      </div>
+
+      <label>
+        Комментарий
+        <textarea id="comment" rows="5" placeholder="Опишите, что хотите застраховать"></textarea>
+      </label>
+
+      <label class="agree">
+        <input type="checkbox" id="agree">
+        Согласен на обработку персональных данных
+      </label>
+
+      <div class="form-actions">
+        <button type="submit">Отправить заявку</button>
+        <button type="reset">Очистить</button>
+      </div>
+
+      <p id="message"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© 2026 ГарантПлюс</p>
+    <p>Страхование автомобиля, здоровья и имущества</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
